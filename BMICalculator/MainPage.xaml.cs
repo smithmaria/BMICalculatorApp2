@@ -84,13 +84,7 @@
                 }
             }
 
-            await DisplayAlert(
-                "BMI Result",
-                $"Gender: {gender}\n" +
-                $"BMI: {bmi:F1}\n" +
-                $"Category: {category}\n\n" +
-                $"Recommendation:\n{recommendation}",
-                "OK");
+            await Navigation.PushAsync(new ResultsPage(bmi, category, recommendation, gender));
         }
     }
 }

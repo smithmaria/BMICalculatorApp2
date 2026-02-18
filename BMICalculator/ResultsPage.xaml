@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BMICalculator.ResultsPage"
+             Title="BMI Results">
+    <VerticalStackLayout Spacing="10" Margin="20">
+        <Label 
+            Text="Your Results"
+            FontSize="Title"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+        <Label x:Name="lblGender"/>
+        <Label x:Name="lblBMI"/>
+        <Label x:Name="lblCategory"/>
+        <Button x:Name="btnRecommendationsNav"
+                Text="Health Recommendations"
+                CornerRadius="10"
+                Clicked="btnRecommendationsNav_Clicked"/>
+        <Button x:Name="btnInputsNav"
+                Text="Return to Inputs"
+                CornerRadius="10"
+                Clicked="btnInputsNav_Clicked"/>
+    </VerticalStackLayout>
+</ContentPage>
